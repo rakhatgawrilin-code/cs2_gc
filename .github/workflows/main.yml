@@ -5,7 +5,6 @@ build:
 runs-on: windows-latest
 steps:
 - uses: actions/checkout@v4
-
 - name: Configure CMake
 run: cmake -B build -A x64
 - name: Build
@@ -13,5 +12,5 @@ run: cmake --build build --config Release
 - name: Upload Artifact
 uses: actions/upload-artifact@v4
 with:
-  name: cs2_gc-windows
-  path: build/Release/*
+name: cs2_gc-windows
+path: build/Release/*
